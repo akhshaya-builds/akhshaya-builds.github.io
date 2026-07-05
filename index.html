@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AKHSHAYA MURUGAN — Portfolio</title>
+  <meta name="description" content="Portfolio of AKHSHAYA MURUGAN — CS student and developer." />
+
+  <!-- Google Fonts: Space Grotesk (headings), Inter (body), JetBrains Mono (code/tags) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#home" class="nav-logo">AM<span class="dot">.</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark and light mode">
+        <!-- icon swapped via JS -->
+        <span class="toggle-icon">🌙</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero container">
+      <div class="hero-text">
+        <p class="hero-eyebrow">
+          <span class="prompt-symbol">&gt;</span> Hi, my name is
+          <span class="cursor" aria-hidden="true"></span>
+        </p>
+        <h1 class="hero-name">AKHSHAYA MURUGAN</h1>
+        <p class="hero-tagline">
+          CS student building AI-assisted, full-stack projects.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <img src="assets/profile.jpg" alt="Portrait of AKHSHAYA MURUGAN" />
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about container">
+      <h2 class="section-title"><span class="section-index">01</span> About</h2>
+
+      <div class="about-grid">
+        <p class="about-bio">
+          I'm a Computer Science student who enjoys turning ideas into working
+          products quickly — often by pairing traditional coding with AI tools
+          to move faster without cutting corners on quality. I care about
+          clean interfaces, practical engineering, and building things people
+          actually use.
+        </p>
+
+        <div class="skills">
+          <h3 class="skills-heading">Skills &amp; Tools</h3>
+          <ul class="skills-list">
+            <li>C</li>
+            <li>C++</li>
+            <li>Python</li>
+            <li>SQL</li>
+            <li>Figma</li>
+            <li>Streamlit</li>
+            <li>Canva</li>
+            <li>Gamma</li>
+            <li>Prompt-driven dev (ChatGPT / Claude)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section id="projects" class="projects container">
+      <h2 class="section-title"><span class="section-index">02</span> Projects</h2>
+
+      <div class="project-grid">
+
+        <article class="project-card">
+          <div class="project-card-head">
+            <h3>AI Complaint Routing System</h3>
+            <span class="project-tag">Full-Stack · AI/ML</span>
+          </div>
+          <p>
+            A multilingual complaint-routing application that transcribes,
+            understands, and routes citizen complaints automatically —
+            combining speech recognition with regional-language NLP.
+          </p>
+          <ul class="tech-list">
+            <li>Whisper</li>
+            <li>IndicBERT</li>
+            <li>Flutter</li>
+            <li>React</li>
+            <li>Firebase</li>
+            <li>Flask</li>
+            <li>MongoDB</li>
+            <li>PostgreSQL</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener">Live Demo ↗</a>
+            <a href="#" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-head">
+            <h3>This Portfolio Site</h3>
+            <span class="project-tag">Front-End</span>
+          </div>
+          <p>
+            A single-page personal portfolio built from scratch with plain
+            HTML, CSS, and JavaScript — including a custom dark/light theme
+            toggle — and deployed via GitHub Pages.
+          </p>
+          <ul class="tech-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>GitHub Pages</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener">Live Site ↗</a>
+            <a href="#" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="contact container">
+      <h2 class="section-title"><span class="section-index">03</span> Contact</h2>
+      <p class="contact-intro">
+        Open to internships and web-developer-adjacent roles — feel free to reach out.
+      </p>
+
+      <div class="contact-links">
+        <a href="mailto:akhsh107@gmail.com" class="contact-link">
+          Email <span>akhsh107@gmail.com</span>
+        </a>
+        <a href="https://https://www.linkedin.com/in/akhshaya-murugan/" target="_blank" rel="noopener" class="contact-link">
+          LinkedIn <span>/in/akhshaya-murugan/</span>
+        </a>
+        <a href="https://github.com/akhshaya-builds" target="_blank" rel="noopener" class="contact-link">
+          GitHub <span>@akhshaya-builds</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built by AKHSHAYA MURUGAN — © <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
